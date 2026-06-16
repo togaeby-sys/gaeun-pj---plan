@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko" class="theme-light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>문경 가은 아웃도어 페스티벌 — 기획서 v6</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<style>
+:root{--bg:#F7F5F0;--surface:#FFFFFF;--surface-hover:#EFEBE2;--border:rgba(43,43,43,0.12);--text:#2B2B2B;--text-secondary:#6E6A62;--accent:#314D3D;--accent-secondary:#8A6B4F;--point:#D96C3D;}
+.theme-light{--bg:#F7F5F0;--surface:#FFFFFF;--surface-hover:#EFEBE2;--border:rgba(43,43,43,0.12);--text:#2B2B2B;--text-secondary:#6E6A62;--accent:#314D3D;--accent-secondary:#8A6B4F;--point:#D96C3D;}
+.theme-dark{--bg:#1b231e;--surface:#243029;--surface-hover:#2d3a31;--border:rgba(255,255,255,0.13);--text:#EDEFEA;--text-secondary:#a7b1a8;--accent:#7fae8f;--accent-secondary:#c3a07f;--point:#e8855a;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;font-weight:400;
+  background-image:radial-gradient(circle at 8% -2%,rgba(49,77,61,0.07),transparent 40%),radial-gradient(circle at 96% 4%,rgba(217,108,61,0.06),transparent 42%);background-attachment:fixed;}
+@media (max-width:375px){body{overflow-x:hidden}}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 8px 0}.skip-link:focus{left:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:62px 0;border-bottom:1px solid var(--border);scroll-margin-top:18px}header.cover{scroll-margin-top:18px}
+@media (max-width:768px){section{padding:44px 0}}
+h1{font-weight:800;font-size:clamp(2.3rem,5.4vw,3.6rem);letter-spacing:-0.03em;line-height:1.12}
+h2{font-weight:700;font-size:clamp(1.8rem,3.6vw,2.4rem);letter-spacing:-0.02em;margin-bottom:10px}
+h3{font-weight:600;font-size:1.3rem;letter-spacing:-0.01em}
+p{color:var(--text-secondary);font-size:1.02rem}
+.eyebrow{font-weight:700;font-size:0.82rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--point);margin-bottom:14px}
+.lead{font-size:1.14rem;color:var(--text-secondary);max-width:840px;margin-top:14px}
+.muted{font-size:0.85rem;color:var(--text-secondary)}
+.cover{padding:80px 0 0;border-bottom:1px solid var(--border)}
+.badge{display:inline-flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:7px 14px;font-size:0.8rem;font-weight:600;color:var(--text-secondary);margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--point)}
+.cover h1 span{color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chip{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 16px;font-size:0.9rem;font-weight:600}
+.chip b{color:var(--accent)}
+.bigimg{margin-top:34px;border-radius:18px 18px 0 0;overflow:hidden;border:1px solid var(--border);border-bottom:none;height:430px}
+.bigimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:768px){.bigimg{height:250px}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin-top:30px}
+.grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(3,1fr)}
+.grid-4{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:30px}
+@media (max-width:768px){.grid,.grid.c2,.grid.c3,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px;transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 10px 30px rgba(43,43,43,0.08);border-color:var(--accent)}
+.card .ic{width:40px;height:40px;border-radius:11px;background:rgba(49,77,61,0.10);display:flex;align-items:center;justify-content:center;color:var(--accent);margin-bottom:13px;font-weight:800}
+.card h3{font-size:1.08rem;margin-bottom:7px}.card p{font-size:0.93rem}
+.tag{display:inline-block;font-size:0.7rem;font-weight:700;padding:2px 8px;border-radius:5px;background:rgba(49,77,61,0.12);color:var(--accent);margin-bottom:8px}
+.tag.amber{background:rgba(217,108,61,0.15);color:#b3531f}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
+.kpi .v{font-weight:800;font-size:1.7rem;letter-spacing:-0.03em;color:var(--text);line-height:1.05}
+.kpi .v.accent{color:var(--point)}.kpi .l{font-size:0.85rem;color:var(--text-secondary);margin-top:8px}.kpi .s{font-size:0.76rem;color:var(--text-secondary);margin-top:4px;opacity:.85}
+.photo{border-radius:14px;overflow:hidden;border:1px solid var(--border);background:var(--surface-hover)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.fillphoto{position:relative}.fillphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px;align-items:stretch}
+.two.wide{grid-template-columns:1.1fr 1fr}
+@media (max-width:768px){.two,.two.wide{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px}
+.panel.main{border-top:3px solid var(--accent)}.panel.sub{border-top:3px solid var(--accent-secondary)}
+.panel h3{font-size:1.18rem;margin-bottom:6px}.panel .sub{font-size:0.8rem;color:var(--text-secondary);margin-bottom:12px}
+.li{display:flex;gap:10px;margin-bottom:9px;font-size:0.92rem;color:var(--text-secondary)}.li svg{flex:0 0 17px;color:var(--accent);margin-top:3px}
+.course{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.course span{flex:1;min-width:90px;text-align:center;background:var(--surface-hover);border:1px solid var(--border);border-radius:10px;padding:10px 6px;font-weight:700;font-size:0.9rem;color:var(--accent)}
+.course span small{display:block;font-weight:400;color:var(--text-secondary);font-size:0.74rem;margin-top:2px}
+.callout{background:linear-gradient(135deg,rgba(49,77,61,0.10),rgba(217,108,61,0.09));border:1px solid var(--border);border-radius:16px;padding:28px;margin-top:28px}.callout h3{margin-bottom:8px}.callout b{color:var(--point)}
+.efx{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.efx span{background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:9px 16px;font-size:0.9rem;font-weight:600;color:var(--text)}
+.efx span::before{content:'›';color:var(--point);font-weight:800;margin-right:7px}
+.vision{font-size:clamp(1.4rem,3vw,2rem);font-weight:700;line-height:1.45;letter-spacing:-0.02em;color:var(--text);margin-top:8px}
+.vision b{color:var(--point)}
+.toc{display:none;position:fixed;left:16px;top:26px;width:178px;max-height:calc(100vh - 48px);overflow-y:auto;z-index:90;padding:6px;border-right:1px solid var(--border)}
+.toc-brand{padding:4px 10px 12px;margin-bottom:8px;border-bottom:1px solid var(--border)}
+.toc-brand .bt{font-weight:800;font-size:1.05rem;letter-spacing:0.01em;color:var(--text);line-height:1.1}.toc-brand .bt span{color:var(--point)}
+.toc-brand .bs{font-size:0.75rem;color:var(--text-secondary);margin-top:3px;font-weight:600}.toc-brand .bo{font-size:0.7rem;color:var(--text-secondary);margin-top:2px;opacity:.85}
+.toc-link{display:block;padding:7px 10px;border-radius:8px;font-size:0.84rem;line-height:1.3;color:var(--text-secondary);text-decoration:none;font-weight:500;border-left:2px solid transparent;transition:background .15s,color .15s}
+.toc-link .n{color:var(--accent);font-weight:700;font-size:0.74rem;margin-right:5px}
+.toc-link:hover{background:var(--surface-hover);color:var(--text)}
+.toc-link.active{color:var(--text);background:var(--surface);border-left-color:var(--point)}.toc-link.active .n{color:var(--point)}
+@media (min-width:1200px){.toc{display:block} body{padding-left:200px}}
+.viz-menu{position:fixed;top:18px;right:18px;z-index:120}
+.viz-menu-toggle{width:44px;height:44px;border-radius:11px;background:var(--surface);border:1px solid var(--border);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--text)}
+.viz-menu-dropdown{position:absolute;right:0;top:52px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:8px;min-width:180px;box-shadow:0 12px 34px rgba(43,43,43,0.16);display:none}
+.viz-menu-dropdown.open{display:block}
+.viz-menu-dropdown button{width:100%;text-align:left;background:transparent;border:none;color:var(--text);padding:10px 12px;border-radius:8px;cursor:pointer;font-size:0.9rem;font-family:inherit}.viz-menu-dropdown button:hover{background:var(--surface-hover)}
+.animate{opacity:0;transform:translateY(22px);animation:fadeInUp .7s cubic-bezier(.2,.7,.3,1) forwards}.delay-1{animation-delay:.08s}.delay-2{animation-delay:.16s}.delay-3{animation-delay:.24s}
+@keyframes fadeInUp{to{opacity:1;transform:none}}
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}[data-reveal].in{opacity:1;transform:none}
+footer{padding:44px 0;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.animate,[data-reveal]{opacity:1!important;transform:none!important}}
+@media print{.viz-menu,.toc{display:none}body{padding-left:0}section{padding:22px 0;break-inside:avoid}body{background:#fff}.card,.kpi,.panel{box-shadow:none}}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">본문 바로가기</a>
+<nav class="toc" aria-label="목차">
+<div class="toc-brand"><div class="bt">GAEUN <span>OUTDOOR</span></div><div class="bs">문경 가은 아웃도어 페스티벌</div><div class="bo">기획·운영 (주)더모빌</div></div>
+<a href="#cover" class="toc-link">표지</a>
+<a href="#sec01" class="toc-link"><span class="n">01</span> 비전</a>
+<a href="#sec02" class="toc-link"><span class="n">02</span> 왜 오리엔티어링</a>
+<a href="#sec03" class="toc-link"><span class="n">03</span> 지금이 기회</a>
+<a href="#sec04" class="toc-link"><span class="n">04</span> 왜 문경</a>
+<a href="#sec05" class="toc-link"><span class="n">05</span> 프로그램</a>
+<a href="#sec06" class="toc-link"><span class="n">06</span> 체류·캠프빌리지</a>
+<a href="#sec07" class="toc-link"><span class="n">07</span> 운영 철학</a>
+<a href="#sec08" class="toc-link"><span class="n">08</span> 장소·코스</a>
+<a href="#sec09" class="toc-link"><span class="n">09</span> 기대효과</a>
+<a href="#sec10" class="toc-link"><span class="n">10</span> 핵심 메시지</a>
+</nav>
+<div class="viz-menu">
+  <button class="viz-menu-toggle" onclick="toggleMenu()" aria-label="메뉴 열기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <div class="viz-menu-dropdown" id="vizMenuDropdown">
+    <button onclick="cycleTheme()">◐ 라이트 / 다크</button>
+    <button onclick="downloadImage()">⬇ PNG 저장</button>
+    <button onclick="window.print()">🖨 인쇄 / PDF</button>
+  </div>
+</div>
+
+<main id="main-content">
+
+<header class="cover" role="banner" id="cover">
+  <div class="wrap">
+    <span class="badge animate"><span class="dot"></span>태평양조 · 오리엔티어링협회 &nbsp;|&nbsp; 기획·운영 (주)더모빌 &nbsp;|&nbsp; 기획서 v6</span>
+    <h1 class="animate delay-1">대회가 아니라,<br><span>문화를 만든다</span></h1>
+    <p class="lead animate delay-2">트레일러닝의 자유, 오리엔티어링의 탐험, 캠핑의 낭만을 하나로 — 기록을 겨루는 대회가 아니라 <b>길을 찾고 미션을 풀고 사람과 교류하는 경험 중심의 아웃도어 문화 축제</b>. 문경만의 새로운 아웃도어 놀이를 만드는 <b>문경 가은 아웃도어 페스티벌</b>. 초기 약 <b>300명</b>, 규모보다 밀도.</p>
+    <div class="meta animate delay-3">
+      <div class="chip">메인 · <b>트레일 오리엔티어링</b></div>
+      <div class="chip">서브 · <b>무다리 운동회(크루)</b></div>
+      <div class="chip">확장 · <b>체류형 캠프빌리지</b></div>
+      <div class="chip">철학 · <b>경쟁보다 경험</b></div>
+    </div>
+    <div class="bigimg animate delay-3"><img src="img/ai_camp.png" alt="가은역 옆 들판의 캠프빌리지 야경"></div>
+  </div>
+</header>
+
+<!-- 1 비전 -->
+<section id="sec01">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>01 · Vision</p>
+    <h2 data-reveal>문경을 대한민국 아웃도어 문화의 새로운 중심지로</h2>
+    <p class="lead" data-reveal>이 프로젝트는 단순한 스포츠 대회가 아닙니다. 트레일러닝·오리엔티어링·백패킹/캠핑을 결합한 <b>새로운 형태의 아웃도어 문화 축제</b>를 만드는 일입니다. 트레일러닝 대회도, 오리엔티어링 경기만도 아닌 — <b>문경만의 새로운 아웃도어 놀이 문화</b>를 만들어가는 것이 핵심입니다.</p>
+    <div class="grid c3">
+      <div class="card" data-reveal><span class="tag">관점 1</span><h3>대회가 아니라 문화</h3><p>누가 빠른지가 아니라, 얼마나 즐겁게 탐험하고 새로운 경험을 만들었는지가 중요하다.</p></div>
+      <div class="card" data-reveal><span class="tag">관점 2</span><h3>행사가 아니라 거점</h3><p>한 번의 이벤트가 아니라, 새 아웃도어 문화가 자라는 거점을 문경에 만든다.</p></div>
+      <div class="card" data-reveal><span class="tag amber">관점 3</span><h3>오고 싶어 하는 축제</h3><p>많은 사람이 오는 축제가 아니라, 많은 사람이 오고 싶어 하는 축제를 지향한다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 왜 오리엔티어링 -->
+<section id="sec02">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>02 · Why Orienteering</p>
+    <h2 data-reveal>왜 지금, 오리엔티어링인가</h2>
+    <p class="lead" data-reveal>아웃도어 시장이 <b>경쟁 중심에서 경험 중심으로</b> 옮겨가고 있습니다. 러닝·트레일러닝 인구는 급증했지만 기록 경쟁과 반복 훈련에 피로를 느끼는 사람도 늘었고, MZ세대는 결과보다 과정·경험을 중시합니다. 오리엔티어링은 이 흐름과 정확히 맞습니다.</p>
+    <div class="grid c3">
+      <div class="card" data-reveal><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11a3 3 0 1 0 6 0 3 3 0 0 0-6 0z"/><path d="M17.7 16.7 13.4 21a2 2 0 0 1-2.8 0l-4.2-4.3a8 8 0 1 1 11.3 0z"/></svg></div><h3>찾는 과정이 곧 재미</h3><p>빨리 달리는 게 아니라 직접 길을 찾고 전략을 세우고 탐험하는 과정 자체가 즐거움이 된다.</p></div>
+      <div class="card" data-reveal><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5 11-11"/></svg></div><h3>요즘 콘텐츠와 같은 결</h3><p>러닝크루·스탬프 투어·방탈출·미션형 여행·게임화된 스포츠와 결이 같다.</p></div>
+      <div class="card" data-reveal><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>누구나 함께</h3><p>체력뿐 아니라 판단력·전략·협동이 중요 → 운동 경험이 적어도, 가족·친구·연인·크루 모두 즐긴다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 지금이 기회 -->
+<section id="sec03">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>03 · Timing</p>
+    <h2 data-reveal>지금이 기회인 이유</h2>
+    <p class="lead" data-reveal>오리엔티어링은 세계적으로 오랜 전통을 가진 스포츠로, 유럽에서는 이미 가족 여가 문화이자 <b>수천 명이 참여하는 지역 축제</b>로 운영됩니다. 국내에도 매니아층과 교육 수요라는 기반은 충분하지만, <b>아직 전국적 대표 축제나 상징적 거점은 없습니다</b>. 경험 중심 아웃도어 문화가 성장하는 지금이, 오리엔티어링을 새로운 문화 콘텐츠로 확장할 적기입니다.</p>
+    <div class="callout" data-reveal>
+      <h3>오리엔티어링협회와 함께 만드는 새로운 문화</h3>
+      <p style="margin-top:6px">단순히 행사를 여는 것이 아니라, 오랜 역사와 전문성을 가진 <b>오리엔티어링협회</b>와 함께 국내 오리엔티어링 문화를 한 단계 성장시키는 프로젝트입니다. 협회의 <b>전문성·정통성</b>과 문경의 <b>자연환경·지역 자원</b>을 결합해, 종목 대회를 넘어 하나의 <b>문화 플랫폼</b>으로 발전시킵니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 왜 문경 -->
+<section id="sec04">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>04 · Why Mungyeong</p>
+    <h2 data-reveal>왜 문경이어야 하는가</h2>
+    <div class="two wide">
+      <div data-reveal>
+        <p class="lead" style="margin-top:0">문경은 산·숲·계곡·마을길·폐광과 산업유산 등 <b>다양한 탐험 자원</b>을 갖춘 지역입니다. 오리엔티어링의 탐험성과 가장 잘 어울리는 환경이며, 트레일러닝·캠핑·관광 등 기존 아웃도어 자원과도 자연스럽게 연결됩니다.</p>
+        <div class="vision" style="margin-top:22px">“오리엔티어링 하면 <b>문경</b>”<br>→ “대한민국 아웃도어 트렌드를<br>가장 먼저 만나는 곳, <b>문경</b>”</div>
+        <p class="muted" data-reveal style="margin-top:18px">새로운 아웃도어 문화가 시작되고, 새로운 놀이가 탄생하고, 새로운 사람들이 모이는 곳. "요즘 아웃도어에서 가장 재밌는 게 뭐야?"라는 질문에 "문경 아웃도어 페스티벌 가봤어?"라는 답이 나오는 축제를 만든다.</p>
+      </div>
+      <div class="photo fillphoto" data-reveal style="min-height:340px"><img src="img/trail.jpg" alt="문경의 숲을 달리는 트레일 러너"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 프로그램 -->
+<section id="sec05">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>05 · Program</p>
+    <h2 data-reveal>프로그램 — 메인 + 서브</h2>
+    <div class="two">
+      <div class="panel main" data-reveal>
+        <span class="tag">MAIN</span>
+        <h3 style="margin-top:6px">트레일 오리엔티어링</h3><div class="sub">탐험·경험 중심 (기록 경쟁이 아님)</div>
+        <p style="font-size:0.95rem">자연 속에서 길을 찾고 미션을 해결하는 메인 프로그램. 경험 수준에 따라 난이도를 선택합니다.</p>
+        <div class="course"><span>입문<small>가볍게 첫 탐험</small></span><span>일반<small>균형 잡힌 코스</small></span><span>챌린지<small>고난도·매니아</small></span></div>
+      </div>
+      <div class="panel sub" data-reveal>
+        <span class="tag amber">SUB</span>
+        <h3 style="margin-top:6px">무다리 운동회</h3><div class="sub">3년차 크루 기반 커뮤니티 콘텐츠</div>
+        <div class="li"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg><div>지난 행사 4개 크루 약 70명 참가, 높은 만족도·호응</div></div>
+        <div class="li"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg><div>오리엔티어링 요소를 활용한 팀 기반 미션(체력·전략·협동·문제해결·소통)</div></div>
+        <div class="li"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg><div>러닝크루·크로스핏·풋살·여자축구·하이킹 등 <b>전국 운동 커뮤니티가 모이는 크루 페스티벌</b></div></div>
+        <div class="li"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/></svg><div>운동 실력보다 <b>팀워크와 재미</b>에 집중</div></div>
+      </div>
+    </div>
+    <div class="two" style="margin-top:18px">
+      <div class="photo" data-reveal style="height:220px"><img src="img/ol_race.jpg" alt="숲 오리엔티어링"></div>
+      <div class="photo" data-reveal style="height:220px"><img src="img/ai_ecoworld.png" alt="가족 오리엔티어링"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 체류·캠프빌리지 -->
+<section id="sec06">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>06 · Stay &amp; Camp Village</p>
+    <h2 data-reveal>체류형 아웃도어 축제로</h2>
+    <p class="lead" data-reveal>하루짜리 스포츠 이벤트가 아니라 <b>체류형 아웃도어 축제</b>를 지향합니다. 낮에는 오리엔티어링과 다양한 프로그램, 저녁에는 캠핑과 커뮤니티 프로그램으로 축제를 이어갑니다. <b>오리엔티어링이 낮의 모험이라면, 캠핑은 밤의 문화</b>입니다.</p>
+    <div class="two wide">
+      <div class="photo fillphoto" data-reveal style="min-height:320px"><img src="img/ai_popup.png" alt="캠프 베이스의 밤, 팝업과 사람들"></div>
+      <div data-reveal>
+        <div class="card" style="margin-bottom:14px"><h3>캠프빌리지 연출</h3><p>행사장을 일반 대회장이 아닌 하나의 <b>아웃도어 베이스캠프</b>로. 쉘터·타프·랜턴·필드테이블로 행사장 전체를 캠프빌리지로 연출합니다.</p></div>
+        <div class="card"><h3>아웃도어 브랜드 협업(확장)</h3><p>브랜드 체험존·장비 전시·테스트·캠핑 라운지·커뮤니티 쉼터·브랜드 팝업으로 확장 — 참가자는 행사 참여를 넘어 <b>하나의 아웃도어 라이프스타일</b>을 경험합니다. (제로그램 협업이 그 실현)</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 운영 철학 -->
+<section id="sec07">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>07 · Operating Philosophy</p>
+    <h2 data-reveal>규모보다 밀도</h2>
+    <p class="lead" data-reveal>처음부터 수천 명 규모를 목표로 하지 않습니다. 참가자 한 명 한 명이 더 깊게 몰입하고, 더 많이 교류하며, 더 강한 기억을 남기는 축제를 만드는 것이 목표입니다. 초기에는 <b>약 300명 내외</b>로 운영하며 완성도 높은 경험에 집중합니다.</p>
+    <div class="callout" data-reveal>
+      <h3>오리엔티어링의 본질은 <b>탐험과 발견</b></h3>
+      <p style="margin-top:6px">사람이 너무 많아지면 길을 찾는 즐거움보다 사람을 따라가는 현상이 생기고 몰입도 떨어집니다. 크루 교류·가족 참여·캠핑·커뮤니티 프로그램 역시 <b>적정 규모일 때</b> 더 강한 경험이 됩니다. 그래서 — 300명이 와서 구경하는 행사가 아니라, <b>300명이 함께 만들어가는 축제</b>.</p>
+    </div>
+    <div class="grid-4">
+      <div class="kpi" data-reveal><div class="v accent">약 300명</div><div class="l">초기 적정 규모</div><div class="s">밀도·몰입 우선</div></div>
+      <div class="kpi" data-reveal><div class="v">만족도</div><div class="l">·재참여율 중심</div><div class="s">참가자 수보다 우선</div></div>
+      <div class="kpi" data-reveal><div class="v">조기 매진</div><div class="l">신청 즉시 접수</div><div class="s">후기가 계속 공유</div></div>
+      <div class="kpi" data-reveal><div class="v">내년을<br>기다리는</div><div class="l">놓치면 아쉬운 행사</div><div class="s">재방문·관계</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 장소·코스 -->
+<section id="sec08">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>08 · Place &amp; Course</p>
+    <h2 data-reveal>한 장소에서, 다양한 아웃도어 경험</h2>
+    <p class="lead" data-reveal>가은역 일원을 베이스로, 한 장소에서 트레일러닝·오리엔티어링·캠핑·지역 탐방을 모두 맛볼 수 있게 구성합니다.</p>
+    <div class="grid c2">
+      <div class="card" data-reveal><span class="tag">베이스</span><h3>가은역 캠프 베이스</h3><p>폐선 철로·양산천을 낀 너른 부지. 출발·도착·캠프빌리지·팝업·시상을 집약. 아자개장터터미널 주차·카페 가은역 인접.</p></div>
+      <div class="card" data-reveal><span class="tag">코스</span><h3>숲 트레일 오리엔티어링</h3><p>배후 산림 임도·능선에 측점 배치, MapRun 기록·동선 자동 측정, 오리엔티어링협회·클럽 코스 검수. 입문/일반/챌린지.</p></div>
+      <div class="card" data-reveal><span class="tag amber">가족·입문</span><h3>에코월드 연계</h3><p>문경에코월드 자이언트 포레스트의 평탄·미션형 코스로 가족·입문자도 안전하게 참여.</p></div>
+      <div class="card" data-reveal><span class="tag">접근성</span><h3>수도권 접근</h3><p>KTX 문경역(판교 85분)·수도권·영남 3시간 내. 산·폐광·산업유산 등 문경 고유 탐험 자원과 연계.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 기대효과 -->
+<section id="sec09">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>09 · Expected Impact</p>
+    <h2 data-reveal>기대 효과</h2>
+    <div class="efx" data-reveal>
+      <span>오리엔티어링 대중화</span><span>가족·청소년 참여 확대</span><span>전국 크루 커뮤니티 유입</span><span>아웃도어 입문자 확대</span><span>체류형 관광 활성화</span><span>지역 콘텐츠 발굴</span><span>브랜드 협찬·파트너십</span><span>문경 대표 아웃도어 축제 브랜드</span><span>대한민국 오리엔티어링 문화 거점</span><span>아웃도어 트렌드 발신지</span>
+    </div>
+  </div>
+</section>
+
+<!-- 10 핵심 메시지 -->
+<section id="sec10" style="border-bottom:none">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>10 · Core Message</p>
+    <h2 data-reveal>대회가 아니라, 문화를 만든다</h2>
+    <div class="vision" data-reveal>
+      대회를 만드는 것이 아니라 <b>문화를</b> 만든다.<br>
+      행사를 여는 것이 아니라 <b>거점을</b> 만든다.<br>
+      많은 사람이 오는 축제가 아니라 <b>많은 사람이 오고 싶어 하는</b> 축제를 만든다.
+    </div>
+    <p class="lead" data-reveal style="margin-top:22px">그리고 언젠가 대한민국 아웃도어 트렌드를 이야기할 때 가장 먼저 떠오르는 이름이 <b>문경</b>이 되도록. 그 시작을 <b>문경 가은 아웃도어 페스티벌</b>에서 만듭니다.</p>
+    <p class="muted" data-reveal style="margin-top:16px">기획·운영 (주)더모빌 · 로컬 파트너 태평양조 · 종목 파트너 오리엔티어링협회 · 아웃도어 브랜드 협업 제로그램(체류형 캠프빌리지)</p>
+  </div>
+</section>
+
+</main>
+<footer><p class="muted">문경 가은 아웃도어 페스티벌 · 기획서 v6 · 기획·운영 (주)더모빌 · 2026</p></footer>
+
+<script>
+var THEME_KEY='gaeun_fest_theme';
+function applyTheme(t){document.documentElement.className='theme-'+t;try{localStorage.setItem(THEME_KEY,t);}catch(e){}}
+function cycleTheme(){var cur=document.documentElement.classList.contains('theme-dark')?'dark':'light';applyTheme(cur==='dark'?'light':'dark');}
+(function(){var t='light';try{var s=localStorage.getItem(THEME_KEY);if(s){t=s;}}catch(e){}document.documentElement.className='theme-'+t;})();
+function toggleMenu(){document.getElementById('vizMenuDropdown').classList.toggle('open');}
+document.addEventListener('click',function(e){if(!e.target.closest('.viz-menu')){var d=document.getElementById('vizMenuDropdown');if(d){d.classList.remove('open');}}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var d=document.getElementById('vizMenuDropdown');if(d){d.classList.remove('open');}}});
+function downloadImage(){var d=document.getElementById('vizMenuDropdown');if(d){d.classList.remove('open');}if(window.htmlToImage){htmlToImage.toPng(document.getElementById('main-content'),{backgroundColor:getComputedStyle(document.body).backgroundColor,pixelRatio:2}).then(function(u){var a=document.createElement('a');a.download='문경가은_아웃도어페스티벌_v6.png';a.href=u;a.click();});}}
+var ro=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target);}});},{threshold:0.08});
+document.querySelectorAll('[data-reveal]').forEach(function(el){ro.observe(el);});
+var tocLinks=document.querySelectorAll('.toc-link');
+var secObs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id=e.target.id;tocLinks.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+id);});}});},{rootMargin:'-45% 0px -50% 0px',threshold:0});
+document.querySelectorAll('header.cover[id], main section[id]').forEach(function(el){secObs.observe(el);});
+</script>
+</body>
+</html>
